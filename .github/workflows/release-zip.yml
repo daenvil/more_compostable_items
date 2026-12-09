@@ -1,0 +1,24 @@
+﻿name: Add datapack zip to release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create datapack zip
+        run: |
+          file="$RUNNER_TEMP/more_compostable_items_${GITHUB_REF_NAME}.zip"
+          zip -qr "$file" data pack.mcmeta pack.png README.txt CHANGELOG.md
+
+      - name: Upload zip to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" "$RUNNER_TEMP/more_compostable_items_${GITHUB_REF_NAME}.zip" --clobber

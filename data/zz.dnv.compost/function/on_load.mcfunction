@@ -1,5 +1,4 @@
 
-schedule function zz.dnv.compost:items_1s 1s
 scoreboard objectives add dnv.compost.target_found dummy
 scoreboard objectives add dnv.compost.raycast_range dummy
 scoreboard objectives add dnv.compost.raycast_range_doubled dummy

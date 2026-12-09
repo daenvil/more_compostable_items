@@ -1,4 +1,4 @@
-# More Compostable Items (v2.0, for Minecraft 26.3+)
+# More Compostable Items (v2.0.1, for Minecraft 26.3+)
 
 A datapack that adds composting mechanics to all vanilla items which *should* be compostable, being as close as possible to vanilla mechanics. Fully customizable.
 
@@ -7,7 +7,7 @@ A datapack that adds composting mechanics to all vanilla items which *should* be
   - On Modrinth: https://modrinth.com/datapack/more-compostable-items
   - On my website: https://daenvil.github.io/MCDatapacks/more_compostable_items.html
 
-- This version was published on 11th of October 2026. Check the webpages above for possible updates.
+- This version was published on 9th of December 2026. Check the webpages above for possible updates.
 
 ## Installation
 

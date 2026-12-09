@@ -1,0 +1,1 @@
+execute as @e[type=item,tag=!dnv.compost.ignore] run function zz.dnv.compost:modify_item_entity
